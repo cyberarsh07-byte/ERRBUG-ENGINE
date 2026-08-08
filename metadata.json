@@ -1,0 +1,6 @@
+{
+  "name": "Automated Code Repair Engine",
+  "description": "AI-powered automated bug repair engine for analyzing stack traces, errors, and linter issues to produce minimal, edge-case-safe fixes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
